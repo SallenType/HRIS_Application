@@ -1,0 +1,41 @@
+########################
+# ENV FILE
+########################
+.env
+.env.local
+.env.production
+.env.development
+
+########################
+# NODE (Express + React + Expo)
+########################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+########################
+# BUILD RESULT
+########################
+# React
+build/
+dist/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+########################
+# PYTHON (Flask)
+########################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/

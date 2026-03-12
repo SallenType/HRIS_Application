@@ -18,7 +18,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const FLASK_URL = "http://localhost:5001";
-const EXPRESS_BASE_URL = "http://192.168.2.115:5000"; 
+const EXPRESS_BASE_URL = "http://192.168.1.5:5000"; 
 
 
 const callFlaskEncode = async (nip, fotoPath) => {

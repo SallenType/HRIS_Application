@@ -14,7 +14,7 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 
 # ------------ Config & Setup ------------
-EXPRESS_API_BASE = os.environ.get("EXPRESS_API_BASE", "http://192.168.2.115:5000/api") 
+EXPRESS_API_BASE = os.environ.get("EXPRESS_API_BASE", "http://192.168.1.5:5000/api") 
 EXPRESS_API_TOKEN = os.environ.get("EXPRESS_API_TOKEN", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwibmlwIjoiMTIzNDU2NzgiLCJlbWFpbCI6ImNlbGxAYWRtaW4uY29tIiwibmFtYSI6IkNlbGwgVml6eiIsInJvbGVfaWQiOjIsInJvbGVfbmFtZSI6IkhSRCIsImlhdCI6MTc2MzU2OTk1NiwiZXhwIjoxNzYzNjU2MzU2fQ.zQ-qpu1ZmS5AzZH2rf9lezs9yolgkaM4HGIfNdq0ocg") # Jika Express memerlukan token S2S
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", 0.6))
 ENC_DIR = os.environ.get("ENC_DIR", "encodings") # Folder untuk cache encoding
